@@ -1,0 +1,38 @@
+# Local Android tools, keys, caches, optional private fixtures and diagnostics
+.android-tools/
+.gradle/
+.kotlin/
+**/build/
+local.properties
+signing/
+exports/
+outputs/
+output/
+media-fixtures/
+
+# Signing/authentication files
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+.env
+.env.*
+*credentials*.json
+*service-account*.json
+
+# IDE and OS metadata
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.DS_Store
+Thumbs.db
+
+# Generated diagnostics and Python bootstrap cache
+*.log
+*.hprof
+*.partial
+__pycache__/
+*.py[cod]
